@@ -4,7 +4,7 @@ now he has his cell in his pocket all day and uses the alarm clock on it too.
 He remembered code language release dates the way other people remembered smells.
  Ruby in high-school computer class was still new in America. 2002–2003… 
  as a memory felt wrong like a miscalculation but Albert had studied it long ago as he recalled presciely.
-That was around the year he found the emblem.
+That was around the year he found the emblem. He was on a cloud based website that enables code writers to team up.
 He could still see it: a GUI icon, small, geometric, almost bored with itself. 
 He clicked it out of curiosity in a lab computer after hours. No installer.
 No splash screen. Just a blinking cursor in the user interactive bar.
