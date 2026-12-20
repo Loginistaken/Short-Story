@@ -2,7 +2,7 @@ The Seventh Signal —
 Albert Madsen was in his early forties now, old enough to remember “online” before the age of wireless networks
 now he has his cell in his pocket all day and uses the alarm clock on it too.
 He remembered code language release dates the way other people remembered smells.
- Ruby in highschool computer class was still new in America. 2002–2003… 
+ Ruby in high-school computer class was still new in America. 2002–2003… 
  as a memory felt wrong like a miscalculation but Albert had studied it long ago as he recalled presciely.
 That was around the year he found the emblem.
 He could still see it: a GUI icon, small, geometric, almost bored with itself. 
@@ -68,11 +68,11 @@ Albert didn’t “invent” anything. That’s not how it felt.
 
 Just months ago Albert went back to his after class job.
 Which, at the time, was a restaurant.
-That’s where a new character with simular media start-up intersts came into the sceen.
+That’s where a new character with similar media start-up interests came into the sceen.
 M was older. An IT student at the local college. 
-He was a psyhic Dj, shared interest in simular music as Albert at work they were friends.
-the coincidence that M shared inteset in Web App 
-deveolpment was one in 10,000 at the time. Just a version zero Web App SMS, built to puzzle someone who studied in the field and 
+He was a intuitive Dj, shared interest in simular music as Albert at work they were friends.
+the coincidence that M shared interest in Web App 
+development was one in 10,000 at the time. Just a version zero Web App SMS, built to puzzle someone who studied in the field and 
 impress him at the same time. Rails hadn’t been released yet. The system was pretending the future had already happened.
 Years later, when SMS version 1 type messenger software had names and new character limits everyone argued about, 
 Albert would remember that night in the restaurant like a perfectly cached response.
@@ -85,9 +85,9 @@ that’s all phones would tolerate. It ran on a backend that assumed a structure
 M frowned "this is yours keep it" M proclaims, " No i wanted you to have it" ALbert replies.M smiled. Then frowned again.
 M then says “ Ruby?,” 
 “On Rails,” Albert replies.As if not to comlicate the fact the language isnt out  yet.
-It  surley wasn’t the first SMS messenger, Albert Pondered. M had his own start up in a simular deveoplment only music, podcasts, artist oriented. 
+It  surley wasn’t the first SMS messenger, Albert Pondered. M had his own start up in a similar development only music, podcasts, artist oriented. 
 ALbert had been learning Ruby amongst his teacher and class-mates in computer class, he played more the director aligning 
-the project with friends who were less premative than AL at Coding. The idea they converted onto Albert's phone was original. 
+the project with friends who were less primitive than AL at Coding. The idea they converted onto Albert's phone was original. 
 Albert had gone out of its way to keep the concept new, 
 No delusions. No prophecies.
 Just a man who clicked the wrong icon once, remembered it clearly, and had the bad habit of
